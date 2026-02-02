@@ -44,7 +44,7 @@ font-weight: bold;
 .login-btn {
     display: block;
     margin: 60px auto;
-    background: black;
+    background: rgb(240, 252, 3);
     color: white;
     border: none;
     padding: 15px 50px;
